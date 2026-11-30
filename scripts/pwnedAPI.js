@@ -25,7 +25,7 @@ export async function checkPasswordLeak(password) {
     const lines = text.split('\n')
 
     for (const line of lines) {
-        const [hashSuffix, count] = line.split(':')
+        const [hashSuffix, count] = line.trim().split(':')
         if (hashSuffix === suffix) {
             return parseInt(count, 10)
     } 
