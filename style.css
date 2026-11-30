@@ -95,3 +95,99 @@ body {
 .password-toogle:hover {
     background: #eef2ff;
 }
+
+/* --- Стили для кнопки проверки --- */
+#check-leak-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  color: #ffffff;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+#check-leak-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.35);
+}
+
+#check-leak-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Состояние кнопки во время отправки запроса */
+#check-leak-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* --- Базовый контейнер для вывода результата --- */
+.leak-status {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border-left: 5px solid transparent;
+  font-size: 14.5px;
+  line-height: 1.5;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.25s ease;
+}
+
+.leak-status:empty {
+  display: none;
+}
+
+.leak-status::before {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.leak-status.checking {
+  background-color: #eff6ff;
+  border-left-color: #3b82f6;
+  color: #1e40af;
+}
+.leak-status.checking::before {
+  content: "⏳";
+}
+
+.leak-status.safe {
+  background-color: #ecfdf5;
+  border-left-color: #10b981;
+  color: #065f46;
+}
+.leak-status.safe::before {
+  content: "🛡️";
+}
+
+.leak-status.danger {
+  background-color: #fef2f2;
+  border-left-color: #ef4444;
+  color: #991b1b;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.12);
+}
+.leak-status.danger::before {
+  content: "⚠️";
+}
+
+.leak-status.warning {
+  background-color: #fffbeb;
+  border-left-color: #f59e0b;
+  color: #92400e;
+}
+.leak-status.warning::before {
+  content: "⚡";
+}
