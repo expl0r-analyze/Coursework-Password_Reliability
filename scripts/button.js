@@ -1,15 +1,18 @@
 function tooglePasswordView() {
-    const passwordInput = document.querySelector('#password')
-    const toogleButton = document.querySelector('#password-toogle')
-
-    toogleButton.addEventListener("click", () => {
-        const shouldShow = passwordInput.type === "password"
-
-        passwordInput.type = shouldShow ? "text" : "password"
-        toogleButton.textContent = shouldShow ? "Скрыть" : "Показать"
-        toogleButton.setAttribute("aria-label", shouldShow ? "Скрыть пароль" : "Показать пароль")
-        toogleButton.setAttribute("aria-pressed", String(shouldShow))
-    })
+    let eyeIcon = document.getElementById("eyeicon")
+    let password = document.getElementById("password")
+    
+    eyeIcon.onclick = function () {
+        
+        if (password.type == "password") {
+            password.type = "text"
+            eyeIcon.src = "pictures/open-eye.png"
+        } 
+        else {
+            password.type = "password"
+            eyeIcon.src = "pictures/close-eye.png"
+        }
+    }
 }
 
 export { tooglePasswordView }
