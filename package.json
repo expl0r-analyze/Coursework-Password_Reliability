@@ -1,0 +1,23 @@
+{
+  "name": "coursework-password_reliability",
+  "version": "1.0.0",
+  "description": "Password Reliability",
+  "homepage": "https://github.com/expl0r-analyze/Coursework-Password_Reliability#readme",
+  "bugs": {
+    "url": "https://github.com/expl0r-analyze/Coursework-Password_Reliability/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expl0r-analyze/Coursework-Password_Reliability.git"
+  },
+  "license": "ISC",
+  "author": "ET",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "zxcvbn": "^4.4.2"
+  }
+}
