@@ -122,7 +122,7 @@ body::before {
 .field__label {
     margin-top: 18px;
     font-size: 14px;
-    color: #84e0da;
+    color: rgb(91, 203, 154);
     line-height: 1.5;
 }
 
@@ -187,13 +187,9 @@ body::before {
 }
 
 #check-leak-btn {
-    margin-left: 32%;
-    margin-top: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 100%;
     gap: 8px;
-    padding: 12px 22px;
+    padding: 15px 22px;
     font-size: 15px;
     font-weight: 600;
     font-family: inherit;
@@ -288,10 +284,9 @@ body::before {
 
 #gen-passwd {
     margin-top: 16px;
-    margin-left: 26%;
+    width: 100%;
     gap: 8px;
     padding: 12px 22px;
-    display: flex;
     font-size: 15px;
     font-weight: 600;
     font-family: inherit;
@@ -318,4 +313,32 @@ body::before {
     opacity: 0.65;
     cursor: not-allowed;
     box-shadow: none;
+}
+
+.gen-passwd__status {
+    margin: 16px auto 0;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border-left: 5px solid transparent;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 500;
+    max-width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: all 0.25s ease;
+    background-color: #8ac7c3;
+    border-left-color: #10b981;
+    color: rgb(6, 95, 70);
+}
+
+.gen-passwd__status:empty {
+    display: none;
+}
+
+footer {
+    margin-top: 16px;
+    color: rgb(91, 203, 154);
 }

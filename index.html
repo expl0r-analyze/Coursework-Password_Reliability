@@ -21,37 +21,45 @@
                     </div>
 
                     <div class="form__input">
-                            <div class="field__wrapper">
-                                <input class="field" type="password" id="password" placeholder="Введите пароль">
-                                <button class="password-toogle" id="password-toogle" type="button"
-                                    aria-label="Показать пароль" aria-pressed="false">
-                                    <img src="pictures/close-eye.png" id="eyeicon">
-                                </button>
-                            </div>
+                        <div class="field__wrapper">
+                            <input class="field" type="password" id="password" placeholder="Введите пароль">
+                            <button class="password-toogle" id="password-toogle" type="button"
+                                aria-label="Показать пароль" aria-pressed="false">
+                                <img src="pictures/close-eye.png" id="eyeicon">
+                            </button>
+                        </div>
 
-                            <div class="strength-container">
-                                <div id="strength-bar"></div>
-                            </div>
+                        <div class="strength-container">
+                            <div id="strength-bar"></div>
+                        </div>
 
-                            <p id="strength-text"><br>
-                            </p>
+                        <p id="strength-text"><br>
+                        </p>
 
-                            <button type="button" id="check-leak-btn">Проверить на утечки</button>
-                            <div class="leak-status" id="leak-status"></div>
+                        <button type="button" id="check-leak-btn" readonly>Проверить на утечки</button>
+                        <div class="leak-status" id="leak-status"></div>
 
-                            <div class="field__label">
-                                <span>Если пароль слабый, то предлагаем сгенерировать надежный в нашем сервисе!</span>
-                            </div>
+                        <div class="field__label">
+                            <span>Если пароль слабый, то предлагаем сгенерировать надежный в нашем сервисе!</span>
+                        </div>
 
-                            <button class="gen-passwd" id="gen-passwd" type="button" aria-label="Сгенерировать пароль" aria-pressed="false">Сгенерировать надежный пароль.🛡️</button>
-                            <div class="gen-passwd__status"></div>
+                        <button class="gen-passwd" id="gen-passwd" type="button" aria-label="Сгенерировать пароль"
+                            aria-pressed="false">Сгенерировать надежный пароль.🛡️</button>
+                        <div class="gen-passwd__status" id="gen-passwd__status"></div>
                         </label>
                     </div>
                 </div>
             </div>
+            <footer>
+                <div align="center">
+                    <sub>Сделано с фокусом на приватность и кибербезопасность 🔐</sub>
+                </div>
         </div>
+        </footer>
     </div>
-    <script src="scripts/zxcvbn.js"></script> //поскольку библиотека не могла вызваться из импорта, то пришлось скопировать файл zxcvbn в scipts и оттуда вызвать
+    </div>
+    <script src="scripts/zxcvbn.js"></script> //поскольку библиотека не могла вызваться из импорта, то пришлось
+    скопировать файл zxcvbn в scipts и оттуда вызвать
     <script type="module" src="scripts/main.js"></script>
 </body>
 
