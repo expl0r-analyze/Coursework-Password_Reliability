@@ -1,5 +1,4 @@
-import { checkPasswordLeak } from "./pwnedAPI.js";
-
+import { checkPasswordLeak } from './pwnedAPI.js'
 
 export function initLeakChecker(inputId, buttonId, resultId) {
   const passwordInput = document.getElementById(inputId)
@@ -27,19 +26,20 @@ export function initLeakChecker(inputId, buttonId, resultId) {
       if (count > 0) {
         leakResult.textContent = `Внимание! Пароль найден в утечках ${count.toLocaleString('ru-RU')} раз.`
         leakResult.className = 'leak-status danger'
-      } else {
+      }
+      else {
         leakResult.textContent = 'Отлично! Пароль не найден в известных утечках.'
         leakResult.className = 'leak-status safe'
       }
-    } catch (error) {
+    }
+    catch (error) {
       leakResult.textContent = 'Ошибка соединения с сервером проверки.'
       leakResult.className = 'leak-status warning'
-    } finally {
-
+    }
+    finally {
       checkButton.disabled = false
     }
   }
-
 
   checkButton.addEventListener('click', runCheck)
 

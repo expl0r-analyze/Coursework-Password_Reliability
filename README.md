@@ -1,21 +1,12 @@
-## ПРОЕКТ НАХОДИТСЯ НА СТАДИИ РАЗРАБОТКИ!
+## ПРОЕКТ НАХОДИТСЯ НА СТАДИИ ДОРАБОТКИ!
 
 
 <div align="center">
-
-  <img src="https://icons8.com" alt="Logo" width="80" height="80" />
 
   <h1>🔐 Password Analyzer & Leak Checker</h1>
 
   <p>
     <strong>Интерактивный веб-анализатор надежности паролей и проверки по базам утечек данных в стиле Kaspersky Password Checker.</strong>
-  </p>
-
-  <p>
-    <img src="https://shields.io" alt="HTML5" />
-    <img src="https://shields.io" alt="CSS3" />
-    <img src="https://shields.io" alt="JavaScript" />
-    <img src="https://shields.io" alt="Security" />
   </p>
 
 </div>
@@ -55,6 +46,7 @@
 ├── scripts/
 │   ├── main.js                 # Точка входа, инициализация всех модулей
 │   ├── passwordStrength.js     # Логика оценки сложности и анимации шкалы
+    ├── generatePass.js         # Логика для создания стойкого пароля длиной в 15 символов
 │   ├── initLeakChecker.js      # Запросы к API Have I Been Pwned (SHA-1 + k-anonymity)
 │   ├── logicIcons.js           # Переключение видимости пароля (глазок)
 │   └── zxcvbn.js               # Локальная сборка библиотеки оценки паролей
@@ -77,14 +69,6 @@
    ```
 3. **Запустите локальный сервер:**
    Откройте проект в **VS Code** и запустите его через расширение **Live Server**.
-
----
-
-## 📸 Скриншот
-
-> ![Демо-версия](image.png)
->
-> 
 
 ---
 
