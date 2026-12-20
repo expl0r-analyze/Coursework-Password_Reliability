@@ -1,5 +1,10 @@
 import { checkPasswordLeak } from './pwnedAPI.js'
 
+const OFFLINE_COMMON_PASSWORDS = new Set([
+  '123456', '12345678', '123456789', 'qwerty', 'password',
+  '111111', '123123', 'admin', 'welcome', '12345'
+])
+
 export function initLeakChecker(inputId, buttonId, resultId) {
   const passwordInput = document.getElementById(inputId)
   const checkButton = document.getElementById(buttonId)
@@ -33,8 +38,14 @@ export function initLeakChecker(inputId, buttonId, resultId) {
       }
     }
     catch (error) {
-      leakResult.textContent = 'Ошибка соединения с сервером проверки.'
-      leakResult.className = 'leak-status warning'
+      if (OFFLINE_COMMON_PASSWORDS.has(password.toLowerCase())) {
+        leakResult.textContent = 'Нет сети, но пароль найден в локальной базе самых частых утечек!'
+        leakResult.className = 'leak-status danger'
+      }
+      else {
+        leakResult.textContent = 'Ошибка соединения с сервером проверки.'
+        leakResult.className = 'leak-status warning'
+      }
     }
     finally {
       checkButton.disabled = false
